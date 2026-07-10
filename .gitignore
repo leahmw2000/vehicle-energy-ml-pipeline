@@ -1,0 +1,25 @@
+# Large data files
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.7z
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model and log outputs
+*.pkl
+*.pickle
+*.joblib
+logs/
+output/
+
+# Operating system files
+.DS_Store
+Thumbs.db
